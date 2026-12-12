@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#F3F6FB</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_card_subtle">#EDF2FA</color>
+    <color name="bg_card_selected">#EBF3FF</color>
+    <color name="stroke_subtle">#DCE4F0</color>
+    <color name="stroke_selected">#2563EB</color>
+
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#5B687E</color>
+    <color name="text_on_accent">#FFFFFF</color>
+
+    <color name="accent_blue">#2563EB</color>
+    <color name="accent_blue_dark">#1D4ED8</color>
+    <color name="accent_indigo">#4F46E5</color>
+    <color name="accent_emerald">#059669</color>
+    <color name="accent_emerald_bg">#E6F7F1</color>
+    <color name="accent_amber">#D97706</color>
+    <color name="accent_amber_bg">#FEF3C7</color>
+
+    <!-- 2x1 Widget Light Surface -->
+    <color name="widget_bg">#F5FFFFFF</color>
+    <color name="widget_stroke">#1F0F172A</color>
+    <color name="widget_pill_track">#EEF2F8</color>
+    <color name="widget_pill_active">#2563EB</color>
+    <color name="widget_text_active">#FFFFFF</color>
+    <color name="widget_text_inactive">#475569</color>
+    <color name="widget_icon_btn_bg">#EEF2F8</color>
+    <color name="widget_icon_tint">#475569</color>
+</resources>

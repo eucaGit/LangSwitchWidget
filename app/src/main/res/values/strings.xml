@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">中文/English</string>
+    <string name="widget_label">中文 / English (2×1)</string>
+    <string name="widget_description">One-tap 2×1 widget to toggle system language between 中文 and English</string>
+    <string name="tile_label">中文 / EN</string>
+
+    <string name="header_title">中文 / English</string>
+    <string name="header_subtitle">One-Tap System Language Switcher</string>
+    <string name="status_ready">1-Tap Switch Ready</string>
+    <string name="status_setup_needed">1-Time Setup Needed</string>
+    <string name="current_lang_format">Current: %1$s</string>
+
+    <string name="lang_zh_title">中文</string>
+    <string name="lang_en_title">English</string>
+    <string name="badge_active">Active</string>
+    <string name="badge_tap_switch">Tap to switch</string>
+    <string name="btn_quick_toggle">Switch Language  (中文 ⇄ English)</string>
+
+    <string name="widget_card_title">2×1 Home Screen Widget</string>
+    <string name="widget_card_desc">Sized cleanly for Samsung Galaxy S21 5G One UI Home. Tap the pill to toggle system language instantly.</string>
+    <string name="btn_add_widget">Add 2×1 Widget to Home Screen</string>
+    <string name="toast_widget_pinned">2×1 widget added to Home screen</string>
+    <string name="toast_widget_manual">Long-press Home screen → Widgets → 中文/English (2×1)</string>
+
+    <string name="setup_card_title">One-Time Permission Setup</string>
+    <string name="setup_card_desc">Android requires two one-time permissions to let a widget switch system language directly. Once granted, it works permanently even after reboot.</string>
+    <string name="perm_write_settings_title">1. Modify System Settings</string>
+    <string name="perm_change_config_title">2. Change System Language</string>
+    <string name="perm_granted">Granted</string>
+    <string name="perm_not_granted">Not granted</string>
+    <string name="btn_grant_write_settings">Allow</string>
+    <string name="btn_grant_shizuku">Grant via Shizuku (No PC)</string>
+    <string name="btn_copy_adb">Copy ADB Command</string>
+    <string name="btn_grant_root">Root Grant</string>
+    <string name="btn_open_locale_settings">Open System Language Settings</string>
+    <string name="adb_hint">Run once from a computer (permanent until uninstall):</string>
+
+    <string name="prefs_card_title">Preferences</string>
+    <string name="pref_zh_variant">Chinese Variant</string>
+    <string name="pref_en_variant">English Variant</string>
+    <string name="pref_widget_tap">2×1 Widget Tap Action</string>
+    <string name="pref_mode_instant">Instant Switch</string>
+    <string name="pref_mode_picker">Open 中文/English</string>
+
+    <string name="toast_switched_zh">已切换系统语言为 中文</string>
+    <string name="toast_switched_en">System language switched to English</string>
+    <string name="toast_adb_copied">ADB command copied to clipboard</string>
+    <string name="toast_shizuku_not_running">Shizuku is not running. Start Shizuku via Wireless Debugging first, or use the ADB command.</string>
+    <string name="toast_shizuku_granted">Permission granted permanently! You can now switch with 1 tap.</string>
+    <string name="toast_shizuku_failed">Shizuku grant failed: %1$s</string>
+    <string name="toast_root_failed">Root permission unavailable on this device</string>
+    <string name="toast_need_setup">Please complete the 1-time permission setup for instant 1-tap switching</string>
+    <string name="toast_switch_error">Switch failed: %1$s</string>
+</resources>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">中文/English</string>
+    <string name="widget_label">中文 / English (2×1)</string>
+    <string name="widget_description">桌面 2×1 小组件，点一下即在中英文之间切换系统语言</string>
+    <string name="tile_label">中文 / EN</string>
+
+    <string name="header_title">中文 / English</string>
+    <string name="header_subtitle">系统语言一键切换 · Galaxy S21 5G 适配</string>
+    <string name="status_ready">一键秒切已就绪</string>
+    <string name="status_setup_needed">需完成一次授权</string>
+    <string name="current_lang_format">当前系统语言：%1$s</string>
+
+    <string name="lang_zh_title">中文</string>
+    <string name="lang_en_title">English</string>
+    <string name="badge_active">当前使用</string>
+    <string name="badge_tap_switch">点击切换</string>
+    <string name="btn_quick_toggle">一键中英互切  (中文 ⇄ English)</string>
+
+    <string name="widget_card_title">2×1 桌面小组件</string>
+    <string name="widget_card_desc">专为三星 Galaxy S21 5G One UI 桌面比例设计，点击胶囊即可秒切系统语言。</string>
+    <string name="btn_add_widget">一键添加到桌面 (2×1)</string>
+    <string name="toast_widget_pinned">已将 2×1 小组件添加到桌面</string>
+    <string name="toast_widget_manual">请长按桌面空白处 → 小组件 → 选择「中文/English (2×1)」</string>
+
+    <string name="setup_card_title">首次使用 · 一次性授权</string>
+    <string name="setup_card_desc">Android 系统要求第三方应用获得以下两项权限后才可直接切换系统语言。授权一次即可永久生效，重启手机也无需重设。</string>
+    <string name="perm_write_settings_title">1. 允许修改系统设置</string>
+    <string name="perm_change_config_title">2. 系统语言切换权限</string>
+    <string name="perm_granted">已授权</string>
+    <string name="perm_not_granted">未授权</string>
+    <string name="btn_grant_write_settings">去开启</string>
+    <string name="btn_grant_shizuku">Shizuku 一键授权（免电脑）</string>
+    <string name="btn_copy_adb">复制 ADB 命令</string>
+    <string name="btn_grant_root">Root 授权</string>
+    <string name="btn_open_locale_settings">直接打开系统语言设置</string>
+    <string name="adb_hint">电脑连接手机后执行一次（卸载前永久有效）：</string>
+
+    <string name="prefs_card_title">偏好设置</string>
+    <string name="pref_zh_variant">中文区域</string>
+    <string name="pref_en_variant">英文区域</string>
+    <string name="pref_widget_tap">点击 2×1 小组件行为</string>
+    <string name="pref_mode_instant">直接切换语言</string>
+    <string name="pref_mode_picker">打开 中文/English</string>
+
+    <string name="toast_switched_zh">已切换系统语言为 中文</string>
+    <string name="toast_switched_en">System language switched to English</string>
+    <string name="toast_adb_copied">已复制 ADB 授权命令</string>
+    <string name="toast_shizuku_not_running">未检测到运行中的 Shizuku，请先用无线调试启动 Shizuku，或使用下方 ADB 命令。</string>
+    <string name="toast_shizuku_granted">授权成功！现在可以直接点击 2×1 小组件一键切换语言。</string>
+    <string name="toast_shizuku_failed">Shizuku 授权失败：%1$s</string>
+    <string name="toast_root_failed">当前设备未获得 Root 权限</string>
+    <string name="toast_need_setup">请先完成下方一次性授权，即可实现桌面一键秒切</string>
+    <string name="toast_switch_error">切换失败：%1$s</string>
+</resources>
